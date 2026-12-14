@@ -1,0 +1,26 @@
+{
+  "author": "77 Projects",
+  "barWidget": {
+    "allowMultiple": false,
+    "category": "Tools",
+    "defaultSection": "right",
+    "description": "Drag a box over text on screen and Earshot reads it aloud",
+    "displayName": "Earshot"
+  },
+  "description": "Drag a box over text on screen and Earshot reads it aloud",
+  "entryPoints": {
+    "barWidget": "BarWidget.qml",
+    "service": "Service.qml",
+    "overlay": "EarshotOverlay.qml"
+  },
+  "id": "77projects.earshot",
+  "kinds": [
+    "bar-widget",
+    "service",
+    "overlay"
+  ],
+  "name": "Earshot",
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "keepLoaded": true
+}
