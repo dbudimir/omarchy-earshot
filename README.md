@@ -73,7 +73,7 @@ omarchy plugin update 77projects.earshot
 ## Links
 
 - Website & macOS app: [clickdragread.com](https://clickdragread.com)
-- Source & issue tracker: [dbudimir/ear-shot](https://github.com/dbudimir/ear-shot)
+- Bug reports & feedback: [GitHub Issues](https://github.com/dbudimir/omarchy-earshot/issues)
 
 ## License
 
